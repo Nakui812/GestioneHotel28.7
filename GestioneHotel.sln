@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.13.35919.96 d17.13
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "GestioneHotel", "GestioneHotel.csproj", "{6813EC97-2316-46AA-AE8F-B7A0DE2FB127}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "GestioneHotelConsole", "..\GestioneHotelConsole\GestioneHotelConsole.csproj", "{71D43233-19E0-427C-9D47-29A25571494D}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{6813EC97-2316-46AA-AE8F-B7A0DE2FB127}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{6813EC97-2316-46AA-AE8F-B7A0DE2FB127}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{6813EC97-2316-46AA-AE8F-B7A0DE2FB127}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{6813EC97-2316-46AA-AE8F-B7A0DE2FB127}.Release|Any CPU.Build.0 = Release|Any CPU
+		{71D43233-19E0-427C-9D47-29A25571494D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{71D43233-19E0-427C-9D47-29A25571494D}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{71D43233-19E0-427C-9D47-29A25571494D}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{71D43233-19E0-427C-9D47-29A25571494D}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {EA83A75B-CBA8-4D18-9684-4C2F960BEB25}
+	EndGlobalSection
+EndGlobal
